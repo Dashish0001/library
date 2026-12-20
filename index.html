@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Library</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>My Library</h1>
+        <button id="new-book-btn">+ New Book</button>
+    </header>
+
+    <main>
+        <div id="book-container"></div>
+    </main>
+
+    <dialog id="book-dialog">
+        <h2>Add New Book</h2>
+
+        <form id="book-form">
+
+            <label for="title">Book Title</label>
+            <input type="text" id="title" required>
+
+            <label for="author">Author</label>
+            <input type="text" id="author" required>
+
+            <label for="pages">Pages</label>
+            <input type="number" id="pages" min="1" required>
+
+            <label class="checkbox-label">
+                <input type="checkbox" id="read">
+                Have you read this book?
+            </label>
+
+            <div class="form-buttons">
+                <button type="submit">Add Book</button>
+                <button type="button" id="close-dialog">Cancel</button>
+            </div>
+
+        </form>
+    </dialog>
+
+</body>
+</html>
